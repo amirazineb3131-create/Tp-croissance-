@@ -17,6 +17,5 @@ jupyter lab
 ```
 ## Analyse statistique
 Comparaison des taux de croissance à 30 °C et 37 °C par test t de Student (seuil α = 0,05).
-!Courbes de croissance
+![Courbes de croissance](téléchargement.png)
 
-(téléchargement.png)
